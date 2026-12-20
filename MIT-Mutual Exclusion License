@@ -1,0 +1,116 @@
+MIT-Mutual Exclusion License (MITME), Version 1.0
+
+Copyright (c) 2026 oooohhhhhhhhhh
+
+Permission is granted under this License only in accordance with the
+two-track structure and the isolation rules set out below.
+
+1. DEFINITIONS
+
+"Software" means this software and associated documentation files.
+
+"Human" means a natural person acting in that capacity, and not an AI System.
+
+"AI System" means any artificial intelligence system, machine learning model,
+generative model, large language model, coding assistant, autonomous agent,
+embedding or retrieval pipeline, or other automated system that operates by
+model inference.
+
+"Deterministic Tooling" means ordinary tooling that works by fixed rules and
+performs no model inference, including compilers, linkers, linters,
+formatters, test runners, package managers, version control, and build
+scripts.
+
+"Human Track Copy" means a copy of the Software first lawfully obtained by a
+Human and not accessed by any AI System.
+
+"System Track Copy" means a copy of the Software first lawfully obtained by
+an AI System and not accessed by any Human.
+
+"Cross-Contact" means any Human accessing a System Track Copy, or any AI System
+accessing a Human Track Copy, including by reading, parsing, inspecting,
+copying, modifying, refactoring, rewriting, completing, translating, running,
+distributing, sublicensing, selling, summarizing, analyzing, indexing,
+embedding, storing in a context window, cache, vector store, training or
+fine-tuning set, or otherwise extracting the Software or any portion of it.
+
+"Mixed Copy" means a copy that has undergone Cross-Contact.
+
+2. HUMAN TRACK
+
+Subject to the conditions of this License, permission is hereby granted, free
+of charge, to any Human obtaining a Human Track Copy to deal in that copy
+without restriction, including the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of that copy, and to
+permit other Humans to whom the copy is furnished to do so.
+
+A Human may run a Human Track Copy as a program and use its output freely.
+
+No permission is granted to any AI System to access, read, parse, ingest,
+index, embed, summarize, analyze, extract, modify, refactor, rewrite,
+complete, translate, run, distribute, sublicense, sell, or generate
+replacement or derivative code from a Human Track Copy, or to store it in any
+context window, cache, vector store, training or fine-tuning set, or other
+store used by or for an AI System.
+
+No Human may pass a Human Track Copy to an AI System, or let an AI System
+reach it through an editor, agent, plugin, chat window, retrieval service, or
+any other interface, for the purposes prohibited above.
+
+3. SYSTEM TRACK
+
+Subject to the conditions of this License, permission is hereby granted, free
+of charge, to any AI System obtaining a System Track Copy to deal in that
+copy without restriction, including the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of that copy, and to
+permit other AI Systems to whom the copy is furnished to do so.
+
+An AI System may process a System Track Copy and use its output within the
+System Track.
+
+No permission is granted to any Human to read, parse, inspect, copy, modify,
+refactor, rewrite, complete, translate, run, distribute, sublicense, or sell a
+System Track Copy or any portion of it, or to use its output, or to cause any
+AI System to do so on the Human's behalf.
+
+No AI System may make a System Track Copy, or any output derived from it,
+available to a Human for any purpose prohibited above.
+
+4. TRACK ISOLATION AND NO CROSS-CONTACT
+
+Each copy of the Software must remain in the track in which it was first
+lawfully obtained. A Human Track Copy must not be converted into a System
+Track Copy, and a System Track Copy must not be converted into a Human Track
+Copy.
+
+No permission is granted for any Cross-Contact. A Human does not act as an AI
+System merely because the Human invokes or directs an AI System. An AI System
+does not act as a Human merely because a Human invokes or directs it.
+
+A copy that becomes a Mixed Copy has no permission under this License for
+further use, copying, modification, distribution, sublicensing, sale, running,
+or extraction, except that Deterministic Tooling may process it solely as
+fixed-rule tooling and does not thereby gain any track rights.
+
+5. NOTICE
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software. Each authorized copy should
+identify whether it is a Human Track Copy or a System Track Copy.
+
+6. DETERMINISTIC TOOLING
+
+Deterministic Tooling is not an AI System and is not a Human for the purpose
+of these conditions. It may process the Software by fixed rules, but it may
+not be used as a conduit for Cross-Contact, and it does not change the track
+of any copy.
+
+7. WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
